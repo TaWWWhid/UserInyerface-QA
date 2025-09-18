@@ -24,6 +24,3 @@ The QA review identifies problems across different sections of the site:
 
 - `QA_Report.pdf` → Full detailed report with all identified issues.
 
----
-
-✍️ *Not yet fixed. Maybe one day 🙂*
